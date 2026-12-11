@@ -29,7 +29,7 @@ The authors' finer labels (Subclass and Type) split the progenitors more usefull
 | IPC-Glia (intermediate progenitors, glial lineage) | 1,551 |
 | **Total used** | **27,271** |
 
-These follow the authors' labels. Fig. 1b of the paper groups IPC-EN with the excitatory lineage and IPC-glia with the macroglial lineage. The paper describes a tripotential intermediate progenitor, Tri-IPC, that produces GABAergic neurons, oligodendrocyte precursor cells and astrocytes, and the preprint text identifies the IPC-glia population as this cell type. The abstract also reports that most glioblastoma cells resemble Tri-IPCs at the transcriptomic level.
+These follow the authors' labels. Fig. 1b of the paper groups IPC-EN with the excitatory lineage and IPC-glia with the macroglial lineage. Later in the paper, the authors show in culture that the IPC-glia population gives rise to astrocytes, oligodendrocyte precursor cells and interneuron-lineage cells, and rename it Tri-IPC (tripotential intermediate progenitor). The Explorer still uses the label IPC-Glia. The abstract also reports that most glioblastoma cells resemble Tri-IPCs at the transcriptomic level.
 
 The authors' broader "Progenitor" class (39,376 nuclei) also includes oligodendrocyte precursor cells (12,105). I left those out, because they are glial precursors and not cortical neural stem cells.
 
